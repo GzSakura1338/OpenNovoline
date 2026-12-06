@@ -1,0 +1,10 @@
+.gradle/
+build/
+run/
+.idea/*
+!.idea/runConfigurations/
+*.iml
+out/
+logs/
+crash-reports/
+hs_err_pid*.log

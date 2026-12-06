@@ -1,0 +1,14 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Novoline" type="Application" factoryName="Application">
+    <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
+    <option name="MAIN_CLASS_NAME" value="novoline0.Bootstrap" />
+    <module name="OpenNovoline.main" />
+    <option name="PROGRAM_PARAMETERS" value="--username Player --version Novoline-lol --gameDir $PROJECT_DIR$/run --assetsDir $USER_HOME$/AppData/Roaming/.minecraft/assets --assetIndex 1.8 --uuid 00000000-0000-0000-0000-000000000000 --accessToken 0 --userProperties {} --userType legacy" />
+    <option name="VM_PARAMETERS" value="-Xmx2G -Dfile.encoding=UTF-8 -Djava.library.path=$PROJECT_DIR$/run/natives -Dorg.lwjgl.librarypath=$PROJECT_DIR$/run/natives -Dnet.java.games.input.librarypath=$PROJECT_DIR$/run/natives --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.desktop/sun.awt=ALL-UNNAMED --add-exports=jdk.naming.dns/com.sun.jndi.dns=ALL-UNNAMED" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/run" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+      <option name="Gradle.BeforeRunTask" enabled="true" tasks="extractNatives" externalProjectPath="$PROJECT_DIR$" vmOptions="" scriptParameters="" />
+    </method>
+  </configuration>
+</component>

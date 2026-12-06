@@ -1,0 +1,45 @@
+package net.minecraft.client.resources.data;
+
+import com.google.common.collect.Sets;
+import com.google.gson.JsonDeserializationContext;
+import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
+import com.google.gson.JsonParseException;
+import java.lang.reflect.Type;
+import java.util.HashSet;
+import java.util.Map.Entry;
+import net.minecraft.client.resources.Language;
+import net.minecraft.util.JsonUtils;
+
+public class LanguageMetadataSectionSerializer extends BaseMetadataSectionSerializer<LanguageMetadataSection> {
+   @Override
+   public String getSectionName() {
+      return "language";
+   }
+
+   public LanguageMetadataSection deserialize(JsonElement jsonElement, Type type, JsonDeserializationContext jsonDeserializationContext) throws JsonParseException {
+      JsonObject asJsonObject = jsonElement.getAsJsonObject();
+      HashSet hashSet = Sets.newHashSet();
+
+      for (Entry entry : asJsonObject.entrySet()) {
+         String string = (String)entry.getKey();
+         JsonObject jsonObject = JsonUtils.getJsonObject((JsonElement)entry.getValue(), "language");
+         String string2 = JsonUtils.getString(jsonObject, "region");
+         String string3 = JsonUtils.getString(jsonObject, "name");
+         boolean flag = JsonUtils.getBoolean(jsonObject, "bidirectional", false);
+         if (string2.isEmpty()) {
+            throw new JsonParseException("Invalid language->'" + string + "'->region: empty value");
+         }
+
+         if (string3.isEmpty()) {
+            throw new JsonParseException("Invalid language->'" + string + "'->name: empty value");
+         }
+
+         if (!hashSet.add(new Language(string, string2, string3, flag))) {
+            throw new JsonParseException("Duplicate language->'" + string + "' defined");
+         }
+      }
+
+      return new LanguageMetadataSection(hashSet);
+   }
+}

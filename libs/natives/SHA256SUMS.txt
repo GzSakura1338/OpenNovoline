@@ -1,0 +1,4 @@
+24afbd5e1fab17da57d16a4d3f19d53f36155ef46a9976484201a4bb9722287f  jinput-platform-2.0.5-natives-windows.jar
+f2e1f2c6bd7511a7504f389b8b716f5d8dc2fdc71e29c89b52644314cf0a228e  lwjgl-platform-2.9.4-nightly-20150209-natives-windows.jar
+75337e7362e489a6f8c9712aeced9e131e82a3ce851cafbd4d03fda284cc7116  twitch-platform-6.5-natives-windows-64.jar
+6428eb438f53afc563d58c7f2a563ca9fcaae80db3520af744de5e5db1c9df6a  twitch-external-platform-4.5-natives-windows-64.jar
